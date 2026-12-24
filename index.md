@@ -31,6 +31,9 @@
 * **[Thinpad T490 backlight repair](projects/T490.md)**
   Replacement of a 0402 SMD fuse by hand.
 
+* **[Imac 2010 27" repair](projects/imac_2010.md)**
+  3.3V power supply repair and display connector soldering
+
 ## Hardware Development & Physics
 
 * **[Franck-Hertz Experiment & Custom Hardware](projects/franck_hertz_experiment.md)**
@@ -48,7 +51,7 @@
 * **[2013 Imac to monitor conversion](projects/imac_2013.md)**
   A faulty Imac was converted into a monitor, using the original power supply and speakers.
 
-* **[2010 Imac to monitor conversion](projects/imac_2010.md)**
+* **[2009 Imac to monitor conversion](projects/imac_2009.md)**
   A faulty Imac was converted into a monitor, with some custom circuitry to reuse the original inverter.
 
 * **[Laboratory classes at BME](projects/lab_classes.md)**
